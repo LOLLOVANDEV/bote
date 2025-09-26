@@ -1,0 +1,11 @@
+(code) code@root:~$ cat config.json
+{
+  "TELEGRAM_TOKEN": "7441689004:AAFFPvfkcn6m4wLZ_zkk3QJJ9ph5sum0LKI",
+  "ELEVEN_API_KEY": "sk_345ece970c1e8168c90a01ae456a63dfa2d101aeaa91bd2c",
+  "NOWPAYMENTS_API_KEY": "DZZV81K-EDTM82E-KY1KG9A-FY8QAD9",
+  "DB_HOST": "127.0.0.1",
+  "DB_NAME": "vlonetonydb",
+  "DB_USER": "postgres",
+  "DB_PASS": "vlonetonydb",
+  "ADMINS": [7839114402, 7408188866]
+}
